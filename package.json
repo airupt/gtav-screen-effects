@@ -1,0 +1,25 @@
+{
+  "name": "gtav-screen-effects",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browse GTA V AnimPostFX screen effects and timecycle modifiers with all their parameters.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "export": "dotnet run -c Release --project export -- data",
+    "stage": "node publish.mjs data stage",
+    "deploy": "vite build && wrangler deploy"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@aws-sdk/client-s3": "^3.1192.0",
+    "vite": "^8.4.4",
+    "wrangler": "^4.175.0"
+  },
+  "engines": {
+    "node": ">=22.19"
+  }
+}
